@@ -1,0 +1,5 @@
+{
+  "name": "SolarHaus Calculator",
+  "description": "A high-fidelity solar potential calculator for German homeowners, featuring regional climate zones, roof type selection, and consumption analytics.",
+  "requestFramePermissions": []
+}
