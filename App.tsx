@@ -6,6 +6,7 @@ import RegionMap from './components/RegionMap';
 import IntegratedStep from './components/IntegratedStep';
 import ResultsView from './components/ResultsView';
 
+
 const App: React.FC = () => {
   const [currentStep, setCurrentStep] = useState<Step>(Step.Region);
   const [activePage, setActivePage] = useState<'home' | 'impressum' | 'datenschutz'>('home');
